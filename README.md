@@ -217,6 +217,15 @@ Screenshots should be reviewed and redacted before publication. Describing an in
 - Integration testing and debugging in n8n.
 - Running n8n locally with Docker.
 
----
+
+## Successful Workflow Execution
+
+The following screenshot demonstrates a successful end-to-end execution of the AI-powered cake order automation workflow in n8n.
+
+**Execution Status:** Succeeded
+
+**Execution Time:** 16.558 seconds
+
+![Successful n8n Workflow Execution](cake-order-execution.png)
 
 **Project format:** Portfolio case study · **Executable workflow:** Private · **Documentation:** Public
